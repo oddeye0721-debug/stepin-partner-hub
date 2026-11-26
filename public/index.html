@@ -379,7 +379,7 @@ details.qa .a{padding:12px 16px 14px 38px;font-size:14.5px;color:var(--ink)}
 .tcards{display:grid;gap:12px;min-width:0}.tcards.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.tcard{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}.tcard p{font-size:14px;color:var(--muted)}.tcard .pill{align-self:flex-start;white-space:normal}@media (max-width:560px){.tcards.c2{grid-template-columns:1fr}}
 .split-img{width:100%;border-radius:var(--r);border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;height:auto}
 @media (max-width:860px){.split{grid-template-columns:1fr}}
-.dlhero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.dlhero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}.dlhero .dlcard.port{grid-column:1/-1}
 .dlcard{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);border:2px solid var(--accent);border-radius:14px;overflow:hidden;background:var(--accent-soft)}
 .dlcard img{width:100%;height:100%;object-fit:cover;display:block;background:var(--sunk)}
 .dlcard .dc{padding:20px;display:flex;flex-direction:column;gap:10px;justify-content:center}
@@ -644,6 +644,7 @@ details.more>div{padding:4px 16px 16px}
     <div class="dlhero">
       <div class="dlcard"><img src="/img/cover_deck.jpg" alt="STEPIN 소개서 표지" width="1000" height="563"><div class="dc"><span class="eyebrow">PDF · 5.2MB · EN</span><h3>STEPIN 소개서 (July 2026)</h3><p>주최 기관·해외 파트너에게 STEPIN과 대회 사례를 소개하는 공식 자료입니다.</p><button class="btn pri lg" data-dl="STEPIN_Introduction_Deck_Jul2026.pdf" data-name="STEPIN Introduction Deck_July 2026.pdf">소개서 다운로드</button></div></div>
       <div class="dlcard"><img src="/img/cover_school.jpg" alt="학교 STEPIN 대회 제안서 표지" width="1000" height="563"><div class="dc"><span class="eyebrow">PDF · 12쪽 · KR</span><h3>학교 STEPIN 대회 제안서</h3><p>교내 대회 · 학교 대항전을 열 때 학생과 학교가 얻는 효과, 대회 방식, 운영 방법을 정리한 자료입니다.</p><button class="btn pri lg" data-dl="STEPIN_Esports_for_School.pdf" data-name="STEPIN_학교 대회 제안서.pdf">제안서 다운로드</button></div></div>
+      <div class="dlcard port"><img src="/img/cover_brochure_20261126.jpg" alt="STEPIN 2026 브로슈어 표지" width="640" height="900" style="object-position:top"><div class="dc"><span class="eyebrow">PDF · 28쪽 · KR · 2026-11-26</span><h3>STEPIN 브로슈어</h3><p>STEPIN 아케이드 · 앱, 플레이 모드, 스테핀 스쿨, 기기 사양을 한 권에 담은 배포용 자료입니다. 첫 미팅 전 사전 전달용으로 좋습니다.</p><button class="btn pri lg" data-dl="STEPIN_Brochure_20261126.pdf" data-name="STEPIN_브로슈어_2026-11-26.pdf">브로슈어 다운로드</button></div></div>
     </div>
   </div>
 
