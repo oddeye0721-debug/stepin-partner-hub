@@ -2,6 +2,12 @@
   "items": [
     {
       "date": "2026.11",
+      "text": "STEPIN 소개서를 국문판 (2026년 5월)으로 교체",
+      "view": "about",
+      "label": "STEPIN 대회 소개"
+    },
+    {
+      "date": "2026.11",
       "text": "STEPIN 브로슈어 최신본 (2026-11-26) 추가",
       "view": "promo:promo",
       "label": "홍보물"
